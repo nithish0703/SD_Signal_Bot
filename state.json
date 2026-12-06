@@ -275,9 +275,21 @@
    "sym": "PUMPUSDT",
    "tp": 0.002699,
    "why": "ran away"
+  },
+  {
+   "at": 1796554952,
+   "cancel_ct": 1796554799999,
+   "entry": 111.62,
+   "side": "LONG",
+   "signal_ct": 1796551199999,
+   "sl": 109.98859521133511,
+   "sweep_t": 1796536800000,
+   "sym": "QNTUSDT",
+   "tp": 136.5,
+   "why": "ran away"
   }
  ],
- "cancelled": 26,
+ "cancelled": 27,
  "closed": [
   {
    "closed": 1792033340,
@@ -535,35 +547,7 @@
  ],
  "last_error_alert": 0,
  "last_heartbeat": "2026-12-06",
- "open": {
-  "QNTUSDT|LONG|smc|1h|1796536800000": {
-   "cancel": 114.8828095773298,
-   "entry": 111.62,
-   "expires_ct": 1796565599999,
-   "fee_r": 0.0684195613348342,
-   "fut": {
-    "entry": 111.52828951299672,
-    "ratio": 0.9991783686883777,
-    "sl": 109.78832691245054,
-    "tp": 136.38784732596355
-   },
-   "kind": "smc",
-   "last_ct": 1796551199999,
-   "opened": 1796551199999,
-   "risk": 1.631404788664895,
-   "side": "LONG",
-   "sl": 109.98859521133511,
-   "sl0": 109.98859521133511,
-   "slp": 1.4615703177431418,
-   "source": "spot-vision",
-   "status": "pending",
-   "sweep_t": 1796536800000,
-   "sym": "QNTUSDT",
-   "tf": "1h",
-   "tp": 136.5,
-   "usd_r": 0.9500207065330422
-  }
- },
+ "open": {},
  "paper_since": "2026-10-01",
  "sent": {
   "BNBUSDT|LONG|smc|1h|1795435200000": 1795446077,
