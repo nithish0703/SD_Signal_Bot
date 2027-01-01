@@ -431,9 +431,21 @@
    "sym": "UNIUSDT",
    "tp": 4.556,
    "why": "expired"
+  },
+  {
+   "at": 1798830152,
+   "cancel_ct": 1798829999999,
+   "entry": 0.003726,
+   "side": "LONG",
+   "signal_ct": 1798811999999,
+   "sl": 0.0035786819130287726,
+   "sweep_t": 1798786800000,
+   "sym": "PUMPUSDT",
+   "tp": 0.003886,
+   "why": "expired"
   }
  ],
- "cancelled": 39,
+ "cancelled": 40,
  "closed": [
   {
    "closed": 1792033340,
@@ -737,42 +749,13 @@
  ],
  "last_error_alert": 0,
  "last_heartbeat": "2027-01-01",
- "open": {
-  "PUMPUSDT|LONG|smc|1h|1798786800000": {
-   "cancel": 0.004020636173942455,
-   "entry": 0.003726,
-   "expires_ct": 1798826399999,
-   "fee_r": 0.025292210051082998,
-   "fut": {
-    "entry": 0.0037227065409546263,
-    "ratio": 0.9991160872127284,
-    "sl": 0.0035719431516539448,
-    "tp": 0.0038825651149086626
-   },
-   "kind": "smc",
-   "last_ct": 1798826399999,
-   "opened": 1798811999999,
-   "risk": 0.00014731808697122754,
-   "side": "LONG",
-   "sl": 0.0035786819130287726,
-   "sl0": 0.0035786819130287726,
-   "slp": 3.9537865531730416,
-   "source": "spot-vision",
-   "status": "pending",
-   "sweep_t": 1798786800000,
-   "sym": "PUMPUSDT",
-   "tf": "1h",
-   "tp": 0.003886,
-   "usd_r": 0.9884466382932604
-  }
- },
+ "open": {},
  "paper_since": "2026-10-01",
  "sent": {
   "ARBUSDT|LONG|smc|1h|1798034400000": 1798048923,
   "HOMEUSDT|LONG|smc|1h|1798351200000": 1798372910,
   "PUMPUSDT|LONG|smc|1h|1798786800000": 1798812098,
   "UNIUSDT|LONG|smc|1h|1798034400000": 1798048901,
-  "WLDUSDT|LONG|smc|1h|1797598800000": 1797620487,
   "WLDUSDT|SHORT|smc|1h|1797771600000": 1797782495,
   "XLMUSDT|SHORT|smc|1h|1797667200000": 1797692536
  }
